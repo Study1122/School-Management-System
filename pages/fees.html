@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Students - School Management</title>
+
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h3>School Management System</h3>
+        <ul>
+            <li>
+                <a href="../dashboard.html">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="students.html" >
+                    <i class="fa-solid fa-user-graduate"></i>
+                    <span>Students</span>
+                    <span class="badge">5</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="teachers.html">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                    <span>Teachers</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="attendance.html">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Attendance</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="fees.html" class="active">
+                    <i class="fa-solid fa-money-bill-wave"></i>
+                    <span>Fees</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="profile.html">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Profile</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <div class="overlay" onclick="toggleSidebar()"></div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <div class="topbar">
+            <div class="hamburger" onclick="toggleSidebar()">☰</div>
+            <h3>Fees Management</h3>
+            <button class="logout">Logout</button>
+        </div>
+
+        <!-- Students Content -->
+        <div class="card">
+            <h3>Fees List</h3>
+            <p>This is where fee table will appear.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script src="../assets/js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,409 @@
+/* ============================= */
+/*        DASHBOARD LAYOUT      */
+/* ============================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ================= Sidebar ================= */
+
+.sidebar {
+    width: 300px;
+    background: var(--primary-dark);
+    color: var(--text-light);
+    padding: 25px 20px;
+    transition: 0.3s ease;
+}
+
+.sidebar h2 {
+    margin-bottom: 35px;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin: 18px 0;
+}
+
+/* Badge Style */
+.badge {
+    background: crimson;
+    color: white;
+    font-size: 11px;
+    padding: 3px 7px;
+    border-radius: 50px;
+    margin-left: auto;
+    font-weight: bold;
+}
+
+/* Make link flex properly */
+
+.sidebar ul li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text-light);
+    font-size: 15px;
+    transition: 0.3s ease;
+    display: block;
+    padding: 8px 10px;
+    border-radius: 6px;
+}
+
+
+.sidebar ul li a:hover {
+    background: var(--primary-color);
+    transform: translateX(5px);
+}
+
+/* Active menu */
+.sidebar ul li a.active {
+    background: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Icons style */
+.sidebar ul li a i {
+    font-size: 16px;
+}
+
+.hamburger {
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+    color: var(--primary-dark);
+}
+
+/* ================= Main Section ================= */
+
+.main {
+    flex: 1;
+    padding: 25px;
+    background: var(--background-color);
+}
+
+/* ================= Topbar ================= */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.topbar h3 {
+    color: var(--primary-dark);
+}
+
+.logout {
+    padding: 7px 14px;
+    border: none;
+    background: var(--primary-color);
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.logout:hover {
+    background: var(--primary-dark);
+}
+
+/* ================= Cards ================= */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: var(--card-color);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: var(--primary-dark);
+    font-size: 16px;
+}
+
+.card p {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+    z-index: 1000;
+}
+
+/* Show overlay */
+.overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Charts Section */
+.charts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.chart-card {
+    background: var(--card-color);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.chart-card h3 {
+    margin-bottom: 15px;
+    color: var(--primary-dark);
+}
+
+
+/* ================= Students Table ================= */
+
+.students-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.search-box {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 60%;
+}
+
+.add-btn {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: var(--primary-dark);
+}
+
+.table-container {
+    overflow-x: auto;
+    background: var(--card-color);
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.student-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.student-table th,
+.student-table td {
+    padding: 12px;
+    text-align: left;
+}
+
+.student-table thead {
+    background: var(--primary-light);
+}
+
+.student-table th {
+    color: var(--primary-dark);
+}
+
+.student-table tbody tr {
+    border-bottom: 1px solid #eee;
+    transition: 0.2s;
+}
+
+.student-table tbody tr:hover {
+    background: #f9f9f9;
+}
+
+/* Status Badges */
+.status {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.action-col{
+  display: flex;
+  margin: 5px;
+  justify-content: space-between;
+  align-content: center;
+}
+
+.status.active {
+    border: 1px green solid;
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.status.inactive {
+    border: 1px red solid;
+    background: #fee2e2;
+    color: #7f1d1d;
+}
+
+/* Action Buttons */
+.edit-btn {
+    background: var(--primary-light);
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.delete-btn {
+    background: crimson;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* ================= Modal ================= */
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-content {
+    background: var(--card-color);
+    padding: 25px;
+    border-radius: 12px;
+    width: 350px;
+    max-width: 90%;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.close-btn {
+    cursor: pointer;
+    font-size: 22px;
+}
+
+#studentForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#studentForm input,
+#studentForm select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+
+/* ================= Responsive ================= */
+
+@media (max-width: 992px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 768px) {
+
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: -300px;
+        height: 100%;
+        width: 300px;
+        z-index: 1001;
+        transition: 0.3s ease;
+    }
+
+    .sidebar.active {
+        left: 0;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .charts {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .students-header {
+        flex-direction: column;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+}

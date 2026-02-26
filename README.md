@@ -2,6 +2,11 @@
 
 A responsive School Management System website built using HTML, CSS, and JavaScript.
 
+![HTML](https://img.shields.io/badge/HTML-5-orange)
+![CSS](https://img.shields.io/badge/CSS-3-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
+![Responsive](https://img.shields.io/badge/Design-Responsive-green)
+
 ---
 
 ## 📌 Project Description
@@ -11,6 +16,31 @@ It includes dashboard layout, student management, teacher management,
 attendance tracking, and fees management pages.
 
 ---
+
+## Folder
+ <pre>
+ school-management-system/ 
+ │ 
+ ├── index.html 
+ ├── login.html 
+ ├── dashboard.html 
+ |
+ ├── pages/ 
+ │   ├── students.html 
+ │   ├── teachers.html 
+ │   ├── attendance.html 
+ │   ├── fees.html 
+ │   ├── classes.html 
+ │   └── profile.html 
+ |
+ ├── assets/ 
+ │   ├── css/ 
+ │   ├── js/ 
+ │   ├── images/ 
+ │   └── fonts/ 
+ │ 
+ └── README.md
+ </pre>
 
 ## 🚀 Features
 

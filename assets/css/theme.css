@@ -1,0 +1,25 @@
+/* ============================= */
+/*       GLOBAL THEME FILE      */
+/* ============================= */
+
+:root {
+
+    /* 🎨 Purple Theme Colors */
+    --primary-color: #7C3AED;
+    --primary-dark: #4C1D95;
+    --primary-light: #A78BFA;
+
+    --background-color: #F5F3FF;
+    --card-color: #FFFFFF;
+
+    --text-dark: #1F2937;
+    --text-light: #EDE9FE;
+
+}
+
+/* 🌍 Global Font */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--primary-light);
+    color: var(--primary-dark);
+}
